@@ -36,6 +36,7 @@ scipy==1.18.1
 shapely==2.2.0
 simplejson==4.3.0
 threadpoolctl==3.8.0
+truststore==0.10.5
 tzdata==2026.6
 urllib3==2.8.0
 xyzservices==2026.9.1
