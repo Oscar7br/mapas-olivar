@@ -55,7 +55,11 @@ def limpiar_coordenadas(df):
     return lon, lat, notas
 
 
-def main():
+def preparar_puntos():
+    """Lee el CSV, limpia coordenadas y marca en qué región cae cada punto.
+
+    Devuelve (GeoDataFrame de puntos con 'estado_coord' y 'nota', filas del CSV).
+    """
     df = pd.read_csv(CSV, encoding="latin-1", sep=";", dtype=str)
     filas_csv = len(df)
     lon, lat, notas = limpiar_coordenadas(df)
@@ -75,22 +79,32 @@ def main():
     puntos.loc[otra, "nota"] = (puntos.loc[otra, "nota"] + " El punto cae en "
                                 + puntos.loc[otra, "NAME_1"].fillna("fuera del Perú")
                                 + ", no en la región del CSV.").str.strip()
+    return puntos, filas_csv
+
+
+def popup_html(fila):
+    """Contenido del popup de un compromiso."""
+    contenido = (
+        f"<b>Caso:</b> {html.escape(fila['NOMBRE DEL CASO'])}<br>"
+        f"<b>Región:</b> {html.escape(fila['REGIÓN'])}<br>"
+        f"<b>Tipo de compromiso:</b> {html.escape(str(fila['TIPO DE COMPROMISO']))}"
+        f"<br><span style='color:#777'>ID {html.escape(fila['ID'])}</span>"
+    )
+    if fila["nota"]:
+        contenido += f"<br><i style='color:#b45309'>{html.escape(fila['nota'])}</i>"
+    return contenido
+
+
+def main():
+    puntos, filas_csv = preparar_puntos()
 
     # Mapa
     mapa = folium.Map(location=[-9.2, -75.0], zoom_start=5, tiles="OpenStreetMap")
     racimo = MarkerCluster(name="Compromisos").add_to(mapa)
     for _, fila in puntos.iterrows():
-        contenido = (
-            f"<b>Caso:</b> {html.escape(fila['NOMBRE DEL CASO'])}<br>"
-            f"<b>Región:</b> {html.escape(fila['REGIÓN'])}<br>"
-            f"<b>Tipo de compromiso:</b> {html.escape(str(fila['TIPO DE COMPROMISO']))}"
-            f"<br><span style='color:#777'>ID {html.escape(fila['ID'])}</span>"
-        )
-        if fila["nota"]:
-            contenido += f"<br><i style='color:#b45309'>{html.escape(fila['nota'])}</i>"
         folium.Marker(
             location=[fila.geometry.y, fila.geometry.x],
-            popup=folium.Popup(contenido, max_width=380),
+            popup=folium.Popup(popup_html(fila), max_width=380),
             tooltip=fila["REGIÓN"],
             icon=folium.Icon(color=COLORES[fila["estado_coord"]], icon="info-sign"),
         ).add_to(racimo)
