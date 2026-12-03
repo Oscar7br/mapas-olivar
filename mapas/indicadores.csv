@@ -1,0 +1,111 @@
+﻿id_gadm,departamento,provincia,distrito,area_km2,celdas_1km,pob_2000,pob_2020,cambio_pct,densidad_2000,densidad_2020
+PER.5.1.1_1,Ayacucho,Cangallo,Cangallo,185.3,223,6420.0,7340.0,14.3,34.6,39.6
+PER.5.1.2_1,Ayacucho,Cangallo,Chuschi,411.5,496,8246.0,8503.0,3.1,20.0,20.7
+PER.5.1.3_1,Ayacucho,Cangallo,Los Morochucos,249.0,297,7313.0,9057.0,23.8,29.4,36.4
+PER.5.1.4_1,Ayacucho,Cangallo,Maria Parado de Bellido,130.8,158,2947.0,2686.0,-8.8,22.5,20.5
+PER.5.1.5_1,Ayacucho,Cangallo,Paras,779.0,939,5204.0,4706.0,-9.6,6.7,6.0
+PER.5.1.6_1,Ayacucho,Cangallo,Totos,115.3,138,3960.0,3730.0,-5.8,34.3,32.4
+PER.5.2.1_1,Ayacucho,Huamanga,Acocro,386.8,468,7492.0,12469.0,66.4,19.4,32.2
+PER.5.2.2_1,Ayacucho,Huamanga,Acos Vinchos,154.0,189,4159.0,7309.0,75.7,27.0,47.5
+PER.5.2.3_1,Ayacucho,Huamanga,Ayacucho,98.8,118,87041.0,140737.0,61.7,880.9,1424.2
+PER.5.2.4_1,Ayacucho,Huamanga,Carmen Alto,20.7,26,10700.0,20344.0,90.1,517.7,984.3
+PER.5.2.5_1,Ayacucho,Huamanga,Chiara,496.8,595,5484.0,8709.0,58.8,11.0,17.5
+PER.5.2.6_1,Ayacucho,Huamanga,Ocros,202.2,246,5386.0,6028.0,11.9,26.6,29.8
+PER.5.2.7_1,Ayacucho,Huamanga,Pacaycasa,58.4,68,2400.0,3820.0,59.2,41.1,65.4
+PER.5.2.8_1,Ayacucho,Huamanga,Quinua,121.6,148,6015.0,6873.0,14.3,49.5,56.5
+PER.5.2.9_1,Ayacucho,Huamanga,San Jose de Ticllas,64.5,77,1512.0,5307.0,251.1,23.4,82.3
+PER.5.2.10_1,Ayacucho,Huamanga,San Juan Bautista,18.1,22,27331.0,67635.0,147.5,1511.5,3740.5
+PER.5.2.11_1,Ayacucho,Huamanga,Santiago de Pischa,122.8,149,1196.0,3133.0,162.0,9.7,25.5
+PER.5.2.12_1,Ayacucho,Huamanga,Socos,82.3,102,6655.0,7506.0,12.8,80.9,91.2
+PER.5.2.13_1,Ayacucho,Huamanga,Tambillo,179.2,214,5104.0,7725.0,51.3,28.5,43.1
+PER.5.2.14_1,Ayacucho,Huamanga,Vinchos,950.5,1140,14090.0,19231.0,36.5,14.8,20.2
+PER.5.3.1_1,Ayacucho,Huanca Sancos,Carapo,196.1,233,2556.0,2551.0,-0.2,13.0,13.0
+PER.5.3.2_1,Ayacucho,Huanca Sancos,Sacsamarca,633.0,760,1861.0,1725.0,-7.3,2.9,2.7
+PER.5.3.3_1,Ayacucho,Huanca Sancos,Sancos,1356.1,1634,3384.0,3968.0,17.2,2.5,2.9
+PER.5.3.4_1,Ayacucho,Huanca Sancos,Santiago de Lucanamarca,644.2,778,2620.0,2830.0,8.0,4.1,4.4
+PER.5.4.1_1,Ayacucho,Huanta,Ayahuanco,1140.7,1367,6896.0,24782.0,259.3,6.0,21.7
+PER.5.4.2_1,Ayacucho,Huanta,Huamanguilla,77.0,91,4892.0,5425.0,10.9,63.5,70.4
+PER.5.4.3_1,Ayacucho,Huanta,Huanta,354.8,425,31798.0,60476.0,90.2,89.6,170.5
+PER.5.4.4_1,Ayacucho,Huanta,Iguain,71.1,89,2284.0,4156.0,82.0,32.1,58.4
+PER.5.4.5_1,Ayacucho,Huanta,Luricocha,139.4,167,5105.0,5819.0,14.0,36.6,41.7
+PER.5.4.6_1,Ayacucho,Huanta,Santillana,517.5,617,6759.0,8075.0,19.5,13.1,15.6
+PER.5.4.7_1,Ayacucho,Huanta,Sivia,1511.4,1809,19424.0,29918.0,54.0,12.9,19.8
+PER.5.5.1_1,Ayacucho,La Mar,Anco,1062.0,1273,13355.0,19712.0,47.6,12.6,18.6
+PER.5.5.2_1,Ayacucho,La Mar,Ayna,315.6,380,9473.0,11798.0,24.5,30.0,37.4
+PER.5.5.3_1,Ayacucho,La Mar,Chilcas,154.1,184,2131.0,3627.0,70.2,13.8,23.5
+PER.5.5.4_1,Ayacucho,La Mar,Chungui,1046.0,1254,5412.0,9115.0,68.4,5.2,8.7
+PER.5.5.5_1,Ayacucho,La Mar,Luis Carranza,211.5,252,2271.0,1929.0,-15.1,10.7,9.1
+PER.5.5.6_1,Ayacucho,La Mar,San Miguel,808.4,974,19181.0,18316.0,-4.5,23.7,22.7
+PER.5.5.7_1,Ayacucho,La Mar,Santa Rosa,398.7,472,10445.0,12445.0,19.2,26.2,31.2
+PER.5.5.8_1,Ayacucho,La Mar,Tambo,314.3,378,14401.0,25259.0,75.4,45.8,80.4
+PER.5.6.1_1,Ayacucho,Lucanas,Aucara,879.1,1069,3412.0,7340.0,115.1,3.9,8.3
+PER.5.6.2_1,Ayacucho,Lucanas,Cabana,404.7,483,2217.0,6388.0,188.1,5.5,15.8
+PER.5.6.3_1,Ayacucho,Lucanas,Carmen Salcedo,462.1,554,2756.0,5051.0,83.3,6.0,10.9
+PER.5.6.4_1,Ayacucho,Lucanas,Chaviña,372.3,453,2654.0,2361.0,-11.1,7.1,6.3
+PER.5.6.5_1,Ayacucho,Lucanas,Chipao,1156.2,1394,3884.0,4152.0,6.9,3.4,3.6
+PER.5.6.6_1,Ayacucho,Lucanas,Huac-Huas,312.0,380,2417.0,3221.0,33.3,7.7,10.3
+PER.5.6.7_1,Ayacucho,Lucanas,Laramate,780.3,940,2276.0,1382.0,-39.3,2.9,1.8
+PER.5.6.8_1,Ayacucho,Lucanas,Leoncio Prado,1110.6,1338,1712.0,1412.0,-17.5,1.5,1.3
+PER.5.6.9_1,Ayacucho,Lucanas,Llauta,492.0,590,1512.0,1163.0,-23.1,3.1,2.4
+PER.5.6.10_1,Ayacucho,Lucanas,Lucanas,1207.6,1468,3340.0,5105.0,52.9,2.8,4.2
+PER.5.6.11_1,Ayacucho,Lucanas,Ocana,855.1,1032,3681.0,2942.0,-20.1,4.3,3.4
+PER.5.6.12_1,Ayacucho,Lucanas,Otoca,717.6,869,2820.0,3418.0,21.2,3.9,4.8
+PER.5.6.13_1,Ayacucho,Lucanas,Puquio,860.0,1040,12893.0,15882.0,23.2,15.0,18.5
+PER.5.6.14_1,Ayacucho,Lucanas,Saisa,576.3,699,809.0,1066.0,31.7,1.4,1.8
+PER.5.6.15_1,Ayacucho,Lucanas,San Cristobal,406.3,485,1654.0,2525.0,52.7,4.1,6.2
+PER.5.6.16_1,Ayacucho,Lucanas,San Juan,46.8,59,913.0,2071.0,126.8,19.5,44.3
+PER.5.6.17_1,Ayacucho,Lucanas,San Pedro,727.7,880,3325.0,3173.0,-4.6,4.6,4.4
+PER.5.6.18_1,Ayacucho,Lucanas,San Pedro de Palco,520.9,628,1604.0,1448.0,-9.7,3.1,2.8
+PER.5.6.19_1,Ayacucho,Lucanas,Sancos,1504.9,1819,3983.0,9861.0,147.6,2.6,6.6
+PER.5.6.20_1,Ayacucho,Lucanas,Santa Ana de Huaycahuacho,45.2,55,755.0,702.0,-7.0,16.7,15.6
+PER.5.6.21_1,Ayacucho,Lucanas,Santa Lucia,1030.2,1249,1275.0,916.0,-28.1,1.2,0.9
+PER.5.7.1_1,Ayacucho,Parinacochas,Chumpi,372.0,456,3063.0,2886.0,-5.8,8.2,7.8
+PER.5.7.2_1,Ayacucho,Parinacochas,Coracora,1389.0,1681,12947.0,18320.0,41.5,9.3,13.2
+PER.5.7.3_1,Ayacucho,Parinacochas,Coronel Castañeda,1089.6,1312,883.0,2726.0,208.8,0.8,2.5
+PER.5.7.4_1,Ayacucho,Parinacochas,Laguna Parinacochas,68.3,34,50.0,46.0,-8.8,0.7,0.7
+PER.5.7.5_1,Ayacucho,Parinacochas,Pacapausa,146.9,185,858.0,5147.0,499.9,5.8,35.0
+PER.5.7.6_1,Ayacucho,Parinacochas,Pullo,1560.8,1897,3797.0,6058.0,59.5,2.4,3.9
+PER.5.7.7_1,Ayacucho,Parinacochas,Puyusca,641.9,782,2489.0,2235.0,-10.2,3.9,3.5
+PER.5.7.8_1,Ayacucho,Parinacochas,San Francisco de Ravacayco,102.6,122,549.0,921.0,68.0,5.3,9.0
+PER.5.7.9_1,Ayacucho,Parinacochas,Upahuacho,577.5,694,1227.0,4238.0,245.2,2.1,7.3
+PER.5.8.1_1,Ayacucho,Paucar del Sara Sara,Colta,247.9,295,552.0,1585.0,187.4,2.2,6.4
+PER.5.8.2_1,Ayacucho,Paucar del Sara Sara,Corculla,101.6,121,647.0,440.0,-31.9,6.4,4.3
+PER.5.8.3_1,Ayacucho,Paucar del Sara Sara,Lampa,281.0,339,2211.0,2871.0,29.9,7.9,10.2
+PER.5.8.4_1,Ayacucho,Paucar del Sara Sara,Marcabamba,120.5,148,760.0,841.0,10.6,6.3,7.0
+PER.5.8.5_1,Ayacucho,Paucar del Sara Sara,Oyolo,792.1,965,1106.0,1398.0,26.4,1.4,1.8
+PER.5.8.6_1,Ayacucho,Paucar del Sara Sara,Pararca,56.0,67,656.0,638.0,-2.7,11.7,11.4
+PER.5.8.7_1,Ayacucho,Paucar del Sara Sara,Pausa,251.2,302,3025.0,3025.0,-0.0,12.0,12.0
+PER.5.8.8_1,Ayacucho,Paucar del Sara Sara,San Javier de Alpabamba,117.1,143,488.0,593.0,21.4,4.2,5.1
+PER.5.8.9_1,Ayacucho,Paucar del Sara Sara,San Jose de Ushua,28.6,34,187.0,185.0,-1.4,6.6,6.5
+PER.5.8.10_1,Ayacucho,Paucar del Sara Sara,Sara Sara,85.7,104,821.0,817.0,-0.5,9.6,9.5
+PER.5.9.1_1,Ayacucho,Sucre,Belen,36.5,44,522.0,915.0,75.4,14.3,25.1
+PER.5.9.2_1,Ayacucho,Sucre,Chalcos,54.6,67,777.0,671.0,-13.6,14.2,12.3
+PER.5.9.3_1,Ayacucho,Sucre,Chilcayoc,29.8,35,701.0,578.0,-17.5,23.5,19.4
+PER.5.9.4_1,Ayacucho,Sucre,Huacaña,143.7,171,585.0,765.0,30.9,4.1,5.3
+PER.5.9.5_1,Ayacucho,Sucre,Morcolla,289.0,347,1784.0,1295.0,-27.4,6.2,4.5
+PER.5.9.6_1,Ayacucho,Sucre,Paico,95.4,115,1030.0,878.0,-14.7,10.8,9.2
+PER.5.9.7_1,Ayacucho,Sucre,Querobamba,281.6,337,2596.0,2759.0,6.3,9.2,9.8
+PER.5.9.8_1,Ayacucho,Sucre,San Pedro de Larcay,316.7,384,890.0,1181.0,32.7,2.8,3.7
+PER.5.9.9_1,Ayacucho,Sucre,San Salvador de Quije,125.8,153,1518.0,1749.0,15.3,12.1,13.9
+PER.5.9.10_1,Ayacucho,Sucre,Santiago de Paucaray,61.8,75,1024.0,707.0,-30.9,16.6,11.4
+PER.5.9.11_1,Ayacucho,Sucre,Soras,352.1,428,1169.0,1507.0,28.9,3.3,4.3
+PER.5.10.1_1,Ayacucho,Victor Fajardo,Alcamenca,116.1,137,2442.0,2546.0,4.3,21.0,21.9
+PER.5.10.2_1,Ayacucho,Victor Fajardo,Apongo,175.8,208,1032.0,1607.0,55.6,5.9,9.1
+PER.5.10.3_1,Ayacucho,Victor Fajardo,Asquipata,71.1,85,492.0,471.0,-4.1,6.9,6.6
+PER.5.10.4_1,Ayacucho,Victor Fajardo,Canaria,265.1,321,3827.0,4631.0,21.0,14.4,17.5
+PER.5.10.5_1,Ayacucho,Victor Fajardo,Cayara,63.4,74,1366.0,1158.0,-15.2,21.6,18.3
+PER.5.10.6_1,Ayacucho,Victor Fajardo,Colca,63.4,74,1299.0,1009.0,-22.3,20.5,15.9
+PER.5.10.7_1,Ayacucho,Victor Fajardo,Huamanquiquia,72.4,87,1167.0,1306.0,11.9,16.1,18.1
+PER.5.10.8_1,Ayacucho,Victor Fajardo,Huancapi,239.7,289,2716.0,2027.0,-25.4,11.3,8.5
+PER.5.10.9_1,Ayacucho,Victor Fajardo,Huancaraylla,162.3,194,2578.0,867.0,-66.4,15.9,5.3
+PER.5.10.10_1,Ayacucho,Victor Fajardo,Huaya,156.9,190,2954.0,3651.0,23.6,18.8,23.3
+PER.5.10.11_1,Ayacucho,Victor Fajardo,Sarhua,377.9,460,3088.0,3062.0,-0.8,8.2,8.1
+PER.5.10.12_1,Ayacucho,Victor Fajardo,Vilcanchos,500.0,600,2968.0,2918.0,-1.7,5.9,5.8
+PER.5.11.1_1,Ayacucho,Vilcas Huamán,Accomarca,86.8,105,1696.0,940.0,-44.5,19.5,10.8
+PER.5.11.2_1,Ayacucho,Vilcas Huamán,Carhuanca,54.0,65,1192.0,1002.0,-16.0,22.1,18.6
+PER.5.11.3_1,Ayacucho,Vilcas Huamán,Concepcion,228.8,272,2586.0,3548.0,37.2,11.3,15.5
+PER.5.11.4_1,Ayacucho,Vilcas Huamán,Huambalpa,161.6,197,2245.0,2378.0,5.9,13.9,14.7
+PER.5.11.5_1,Ayacucho,Vilcas Huamán,Independencia,87.6,105,1887.0,1574.0,-16.6,21.5,18.0
+PER.5.11.6_1,Ayacucho,Vilcas Huamán,Saurama,89.1,107,1585.0,1322.0,-16.6,17.8,14.8
+PER.5.11.7_1,Ayacucho,Vilcas Huamán,Vilcas Huaman,220.2,264,7564.0,9083.0,20.1,34.4,41.3
+PER.5.11.8_1,Ayacucho,Vilcas Huamán,Vischongo,277.1,337,4084.0,5486.0,34.3,14.7,19.8
